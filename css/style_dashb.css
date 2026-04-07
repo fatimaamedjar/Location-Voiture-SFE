@@ -1,0 +1,140 @@
+* {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: aliceblue;
+}
+
+
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+section{
+  display: flex;
+  width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+.voiture{
+  padding-top : 30px;
+  flex: 0 0 30%;
+  box-sizing: border-box;
+  text-align: center;
+  padding-left: 10px;
+  padding-right: 10px;
+  background-color: #f4f4f4;
+  border-radius: 20px;
+  box-shadow: 1px 1px 15px black;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 40px;
+}
+.voiture:hover{
+  box-shadow: 1px 1px 5px black;
+  transition: box-shadow 0.3s;
+}
+.voiture > img{
+  height: inherit;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
+input[type="submit"] {
+  margin: 10px;
+  border: none;
+  background-color: cornflowerblue;
+  color: white;
+  border-radius: 20px;
+  width: 100px;
+  height: 35px;
+  margin-top: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+input[type="submit"]:hover{
+  background-color: rgb(64, 125, 238);
+}
+
+
+
+.nav-fltr {
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+}
+
+
+.nav-fltr .slider-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+
+
+
+.places {
+  width: 300px;
+}
+
+input[type=range] {
+  width: 100%;
+  margin-top: 20px;
+  background: #e0e3e7;
+  height: 6px;
+  border-radius: 3px;
+  outline: none;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #007aff;
+  cursor: pointer;
+  margin-top: -6px;
+}
+
+input[type=range]::-moz-range-thumb {
+  height: 18px;
+  width: 18px;
+  border-radius: 50%;
+  background: #007aff;
+  cursor: pointer;
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+
+
+nav{
+  display: flex;
+  justify-content: space-around;
+}
